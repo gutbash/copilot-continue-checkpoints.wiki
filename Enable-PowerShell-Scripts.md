@@ -1,5 +1,5 @@
 
-**Be mindful, enabling PowerShell scripts is a security vulnerability. After installing the dependencies, you should disable unsigned PowerShell scripts before you forget.**
+# Be mindful, enabling PowerShell scripts is a security vulnerability. After installing the dependencies, you should disable unsigned PowerShell scripts before you forget.
 
 1. Start PowerShell as an administrator 
 
